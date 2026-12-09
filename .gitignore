@@ -1,0 +1,14 @@
+target/
+out/
+bin/
+build/
+.idea/
+*.iml
+.vscode/
+*.class
+*.jar
+*.log
+~$*
+*.tmp
+.DS_Store
+Thumbs.db
